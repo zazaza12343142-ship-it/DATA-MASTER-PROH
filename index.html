@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07101f">
+  <title>DATA MASTER PRO | منصة تعلم تحليل البيانات</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">DM</div><div><b>DATA MASTER <span>PRO</span></b><small>أكاديمية تحليل البيانات</small></div></div>
+    <div class="side-label">القائمة الرئيسية</div>
+    <nav id="mainNav">
+      <button class="nav-item active" data-page="overview"><i>⌂</i> لوحة التحكم</button>
+      <button class="nav-item" data-page="paths"><i>▤</i> مسارات التعلم</button>
+      <button class="nav-item" data-page="fundamentals"><i>◉</i> أساسيات تحليل البيانات</button>
+      <button class="nav-item" data-page="excel"><i>▦</i> أكاديمية Excel</button>
+      <button class="nav-item" data-page="query"><i>⟳</i> مختبر Power Query</button>
+      <button class="nav-item" data-page="pivot"><i>▧</i> أكاديمية Power Pivot</button>
+      <button class="nav-item" data-page="dax"><i>ƒx</i> أكاديمية DAX</button>
+      <button class="nav-item" data-page="bi"><i>▥</i> أكاديمية Power BI</button>
+      <div class="side-label sub">التطبيق والتقييم</div>
+      <button class="nav-item" data-page="lab"><i>⌘</i> مختبر البيانات</button>
+      <button class="nav-item" data-page="projects"><i>◈</i> المشاريع العملية</button>
+      <button class="nav-item" data-page="tests"><i>✓</i> الاختبارات</button>
+      <button class="nav-item" data-page="dictionary"><i>A</i> قاموس المصطلحات</button>
+      <button class="nav-item" data-page="achievements"><i>✧</i> الإنجازات</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="support-card"><div class="support-icon">✦</div><b>تحتاج إلى مساعدة؟</b><p>مركز المساعدة والإرشاد التعليمي</p><button data-page="help">زيارة مركز المساعدة ←</button></div>
+      <div class="user-mini"><div class="avatar">م</div><div><b>متعلم جديد</b><small>المستوى التأسيسي</small></div><span>•••</span></div>
+    </div>
+  </aside>
+
+  <main class="main-area">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuBtn" aria-label="فتح القائمة">☰</button>
+      <div class="crumb">الأكاديمية <span>/</span> <b id="crumbTitle">نظرة عامة</b></div>
+      <div class="top-actions"><div class="search"><span>⌕</span><input id="searchInput" placeholder="ابحث عن درس أو مهارة..."></div><button class="icon-btn" title="الإشعارات">♧<em></em></button><div class="top-user"><div class="avatar">م</div><div><b>حساب المتعلم</b><small>مرحباً بك</small></div><span>⌄</span></div></div>
+    </header>
+
+    <section class="page active" id="page-overview">
+      <div class="welcome-row"><div><div class="eyebrow"><span class="pulse"></span> بوابتك إلى عالم البيانات</div><h1>ابدأ رحلتك نحو <span>احتراف تحليل البيانات</span></h1><p>تعلم الأدوات، طبّق المهارات، وابنِ مشاريع حقيقية خطوة بخطوة.</p></div><div class="welcome-actions"><button class="btn secondary" data-page="paths">استكشف المسارات</button><button class="btn primary" data-page="fundamentals">ابدأ التعلم <b>←</b></button></div></div>
+
+      <div class="stats-grid">
+        <article class="stat-card"><div class="stat-top"><span>المسارات التعليمية</span><i class="blue">▤</i></div><strong>06</strong><small><span class="positive">+2</span> مسارات أساسية وتخصصية</small><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+        <article class="stat-card"><div class="stat-top"><span>الدروس التعليمية</span><i class="purple">▣</i></div><strong>240<span class="unit">+</span></strong><small>دروس منظمة حسب المستوى</small><div class="stat-line purple-line"><i style="width:68%"></i></div></article>
+        <article class="stat-card"><div class="stat-top"><span>المشاريع العملية</span><i class="gold">◈</i></div><strong>18</strong><small>مشاريع من مجالات متنوعة</small><div class="stat-line gold-line"><i style="width:46%"></i></div></article>
+        <article class="stat-card"><div class="stat-top"><span>تقدمك الإجمالي</span><i class="green">◉</i></div><strong>0<span class="unit">%</span></strong><small>ابدأ أول درس لتسجيل تقدمك</small><div class="stat-line green-line"><i style="width:3%"></i></div></article>
+      </div>
+
+      <div class="content-grid">
+        <section class="panel architecture">
+          <div class="panel-head"><div><span class="eyebrow">خريطة التعلم</span><h2>رحلتك التعليمية</h2><p>مسار متدرج من الأساسيات إلى بناء حلول ذكاء الأعمال.</p></div><button class="text-btn" data-page="paths">عرض المسارات ←</button></div>
+          <div class="learning-flow">
+            <div class="flow-node"><div class="node-icon excel-icon">X</div><b>Excel</b><small>تحليل وتنظيم</small><span class="node-tag">الأساس</span></div>
+            <div class="flow-link"></div>
+            <div class="flow-node"><div class="node-icon query-icon">⟳</div><b>Power Query</b><small>تنظيف وتحويل</small></div>
+            <div class="flow-link"></div>
+            <div class="flow-node"><div class="node-icon pivot-icon">▦</div><b>Power Pivot</b><small>نمذجة البيانات</small></div>
+            <div class="flow-link"></div>
+            <div class="flow-node"><div class="node-icon dax-icon">ƒx</div><b>DAX</b><small>الحسابات</small></div>
+            <div class="flow-link"></div>
+            <div class="flow-node"><div class="node-icon bi-icon">▥</div><b>Power BI</b><small>التصور والتقارير</small><span class="node-tag final">الاحتراف</span></div>
+          </div>
+          <div class="flow-footer"><span>ابدأ من مستواك الحالي، ويمكنك مراجعة أي مهارة في أي وقت.</span><span class="live-dot">مسار تعليمي متكامل</span></div>
+        </section>
+
+        <section class="panel progress-panel">
+          <div class="panel-head"><div><span class="eyebrow">متابعة الأداء</span><h2>ملخص تقدم التعلم</h2></div><button class="dots">•••</button></div>
+          <div class="progress-ring-wrap"><div class="progress-ring"><div><strong>0%</strong><small>مكتمل</small></div></div><div class="progress-legend"><div><i class="dot blue-dot"></i><span>لم يبدأ</span><b>100%</b></div><div><i class="dot purple-dot"></i><span>قيد التعلم</span><b>0%</b></div><div><i class="dot green-dot"></i><span>مكتمل</span><b>0%</b></div></div></div>
+          <div class="progress-note">سيظهر تقدمك هنا تلقائياً بعد بدء الدروس.</div>
+        </section>
+
+        <section class="panel skill-panel">
+          <div class="panel-head"><div><span class="eyebrow">المهارات الأساسية</span><h2>مصفوفة المهارات</h2></div><button class="text-btn" data-page="paths">التفاصيل ←</button></div>
+          <div class="skill-list">
+            <div class="skill-row"><span>Excel</span><div class="skill-track"><i style="width:0%"></i></div><b>لم يبدأ</b></div>
+            <div class="skill-row"><span>Power Query</span><div class="skill-track"><i class="purple-fill" style="width:0%"></i></div><b>لم يبدأ</b></div>
+            <div class="skill-row"><span>Power Pivot</span><div class="skill-track"><i class="cyan-fill" style="width:0%"></i></div><b>لم يبدأ</b></div>
+            <div class="skill-row"><span>DAX</span><div class="skill-track"><i class="pink-fill" style="width:0%"></i></div><b>لم يبدأ</b></div>
+            <div class="skill-row"><span>Power BI</span><div class="skill-track"><i class="green-fill" style="width:0%"></i></div><b>لم يبدأ</b></div>
+          </div>
+        </section>
+
+        <section class="panel recommendations">
+          <div class="panel-head"><div><span class="eyebrow">خطوتك التالية</span><h2>مقترح لك</h2></div><span class="spark">✦</span></div>
+          <div class="recommend-card"><div class="recommend-icon">▦</div><div><b>تعرّف على أساسيات تحليل البيانات</b><p>ابدأ بفهم دورة حياة البيانات قبل استخدام الأدوات.</p><small>مبتدئ · 20 دقيقة</small></div><button data-page="paths">←</button></div>
+          <div class="recommend-card"><div class="recommend-icon purple-bg">X</div><div><b>اختبر مستواك في Excel</b><p>حدد المهارات التي تحتاج إلى تطويرها.</p><small>تقييم مبدئي · 10 دقائق</small></div><button data-page="tests">←</button></div>
+        </section>
+      </div>
+      <div class="footer-note">DATA MASTER PRO <span>•</span> منصة عربية لتعلم تحليل البيانات وذكاء الأعمال</div>
+    </section>
+
+    <section class="page" id="page-fundamentals">
+      <div class="generic-hero"><div class="eyebrow"><span class="pulse"></span> الأكاديمية الأولى · المستوى التأسيسي</div><h1>أساسيات تحليل البيانات</h1><p>ابدأ بفهم البيانات وطريقة التفكير التحليلي قبل الانتقال إلى الأدوات.</p></div>
+      <div class="course-summary panel"><div><b>منهج تأسيسي عملي</b><p>6 دروس قصيرة · اختبار ختامي · حفظ التقدم على هذا الجهاز</p></div><div class="course-progress"><strong id="courseProgressText">0%</strong><div class="stat-line"><i id="courseProgressBar" style="width:0%"></i></div></div></div>
+      <div class="lesson-layout"><div class="lesson-list panel"><div class="panel-head"><div><span class="eyebrow">محتويات الأكاديمية</span><h2>الدروس</h2></div><span class="node-tag">6 دروس</span></div><div id="lessonButtons"></div><button class="btn secondary quiz-open" id="openQuiz">الاختبار الختامي ←</button></div><article class="lesson-view panel" id="lessonView" aria-live="polite"><div class="eyebrow">الدرس الأول</div><h2 id="lessonTitle">ما هو تحليل البيانات؟</h2><div id="lessonBody"></div><div class="lesson-actions"><button class="btn primary" id="completeLesson">أنهيت هذا الدرس ✓</button><button class="btn secondary" id="nextLesson">الدرس التالي ←</button></div></article></div>
+      <div class="panel quiz-panel" id="quizPanel" hidden><div class="panel-head"><div><span class="eyebrow">قياس الفهم</span><h2>الاختبار الختامي</h2><p>أجب عن الأسئلة ثم اعرض نتيجتك.</p></div></div><div id="quizQuestions"></div><button class="btn primary" id="submitQuiz">تصحيح الاختبار</button><div id="quizResult" class="quiz-result"></div></div>
+    </section>
+    <section class="page" id="page-generic">
+      <div class="generic-hero"><div class="eyebrow"><span class="pulse"></span> DATA MASTER PRO</div><h1 id="genericTitle">مسارات التعلم</h1><p id="genericDesc">تعلم منظّم يجمع بين الشرح والتطبيق والتقييم.</p></div>
+      <div class="generic-grid" id="genericCards"></div>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast">هذه الواجهة هي الإصدار الأول من النموذج.</div>
+<script src="app.js"></script>
+</body>
+</html>
